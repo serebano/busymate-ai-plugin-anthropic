@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.4
+
+- New app icon in `plugin/assets/logo.png`: the letters are centred and take 60 % of the width, the same as on every other platform.
+
 ## 1.1.3
 
 - `submission/tools.json` regenerated from the live server (393 tools): 46 live tools were undeclared (adds `get_tenant_setup_progress`, artifact comments, channel links, knowledge downloads and more). `scripts/scan-live.mjs` reports 0 problems. `scripts/validate.mjs` ok.
